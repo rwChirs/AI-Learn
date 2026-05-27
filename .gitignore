@@ -1,0 +1,25 @@
+dist/
+lib/
+deploy_versions/
+.temp/
+.rn_temp/
+node_modules/
+.DS_Store
+.joycode/
+
+*.vscode
+yarn.lock
+yarn-error.log
+packages/**/lib/
+*.log
+**/package-lock.json
+.idea
+.history
+# .lib
+.yalc
+yalc.lock
+.joycode
+
+node-compile-cache/
+
+.joycode/prompt.json
