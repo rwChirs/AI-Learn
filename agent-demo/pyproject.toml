@@ -1,19 +1,19 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "personal-agent-demo"
 version = "0.1.0"
-description = "A layered personal Agent demo for learning"
+description = "A small personal Agent demo for learning"
 requires-python = ">=3.10"
-dependencies = [
-    "openai>=1.0.0",
-    "python-dotenv>=1.0.0",
-]
+dependencies = []
 
 [project.scripts]
-personal-agent = "personal_agent.cli:main"
+personal-agent = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
 
 [tool.setuptools.packages.find]
-where = ["src"]
+include = ["personal_agent*"]
