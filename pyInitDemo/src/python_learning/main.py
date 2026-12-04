@@ -111,7 +111,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
 
     if args.command == "practice":
-        my_practice.run()
+        my_practice.run_my_practice()
         return 0
 
     if args.command == "hello":

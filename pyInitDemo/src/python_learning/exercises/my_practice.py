@@ -1,7 +1,7 @@
 """这里是你的自由练习区，可以放心修改和试错。"""
 
 
-def run() -> None:
+def run_my_practice() -> None:
     """运行你自己的练习代码。"""
     print("=== 我的自由练习 ===")
     print("打开 exercises/my_practice.py，从下一行 TODO 开始写代码吧！")
@@ -13,4 +13,4 @@ def run() -> None:
 
 
 if __name__ == "__main__":
-    run()
+    run_my_practice()
