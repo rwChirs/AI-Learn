@@ -1,0 +1,26 @@
+[
+  {
+    "role": "system",
+    "content": "你是导购助手......"
+  },
+  {
+    "role": "user",
+    "content": "蓝牙耳机和降噪耳机哪个更便宜？" 
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_call": [
+      {
+        "id": "call_1",
+        "type": "function",
+        "function": {"name": "get_price", "arguments": "{\"name\":\"蓝牙耳机\"}"}
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "content": "{\"name\":\"蓝牙耳机\", \"price\": 129}",
+    "tool_call_id": "call_1"
+  }
+]
